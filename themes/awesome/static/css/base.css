@@ -1,6 +1,9 @@
 /* =========================
    共通フォント＆リセット
    ========================= */
+
+@import url("https://fontsapi.zeoseven.com/200/main/result.css");
+
 html, body {
   margin: 0;
   padding: 0;
@@ -8,6 +11,7 @@ html, body {
   box-sizing: border-box;
   background: transparent;
   font-family: 
+    "cjkFonts 全瀨體",
     "Hiragino Sans GB",
     "Noto Sans SC",
     "Noto Sans JP",
