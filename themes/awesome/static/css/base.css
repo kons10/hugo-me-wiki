@@ -142,6 +142,7 @@ main h2 {
 img {
   max-width: 100%;
   height: auto;
+  image-rendering: pixelated;
 }
 
 a {
