@@ -20,23 +20,23 @@ date: 2026-09-18
 
 ### <md-icon>desktop_windows</md-icon> 主PC
 - OS:Windows 11 Pro With KSM
-- RAM:Panram DDR4-2666 16GB×2枚
-- SSD:WD Green M.2 SATA 2280 480GB
-- M/B:GIGABYTE A52M S2H
+- <md-icon>memory</md-icon>RAM:Panram DDR4-2666 16GB×2枚
+- <md-icon>hard_drive</md-icon>SSD:WD Green M.2 SATA 2280 480GB
+- <md-icon>developer_board</md-icon>M/B:GIGABYTE A52M S2H
 - GPU:GALAXY GF PGTX750Ti-OC-LP/2GD5
-- Power:Antec NE550 Gold
+- <md-icon>power</md-icon>Power:Antec NE550 Gold
 
 ### <md-icon>laptop_windows</md-icon> 学Tab
 - OS:Windows 11 Pro Education Digital lisence
 - CPU:Intel(R) Pentium(R) Silver N6000 @ 1.10GHz (1.11 GHz)
 - RAM:8GB RAM
 
-### <md-icon>mobile_2</md-icon> Mobile
+### <md-icon>mobile_off</md-icon> Mobile
 - <md-icon>adb</md-icon> 801FJ (Arrows U ADB済)−没収済
 - <md-icon>android</md-icon> 801FJ (Arrows U 未ADB)−没収済
 - <md-icon>android</md-icon> 602SO (Xperia XZs)−没収済
-- <md-icon>android</md-icon> LG-D821 (LG Nexus 5)-最近使ってない
-- <md-icon>ios</md-icon> iPhone 5s (DoCoMo)−最近使ってない
+- <md-icon>android</md-icon> LG-D821 (LG Nexus 5)-没収済み
+- <md-icon>ios</md-icon> iPhone 5s (DoCoMo)−没収済
 
 ---
 
