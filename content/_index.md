@@ -39,7 +39,6 @@ date: 2026-09-18
       <div slot="supporting-text">ブログ</div>
       <md-icon slot="end">open_in_new</md-icon>
     </md-list-item>
-    <md-divider></md-divider>
 
     <md-list-item href="https://bsky.knn40.uk" type="link">
       <md-icon slot="start">cloud</md-icon>
@@ -47,7 +46,6 @@ date: 2026-09-18
       <div slot="supporting-text">Blueskyクライアント</div>
       <md-icon slot="end">open_in_new</md-icon>
     </md-list-item>
-    <md-divider></md-divider>
 
     <md-list-item href="https://on-chromeos.pages.dev" type="link">
       <md-icon slot="start">desktop_windows</md-icon>
@@ -55,7 +53,6 @@ date: 2026-09-18
       <div slot="supporting-text">ブラウザ上のChromeOS風デスクトップ</div>
       <md-icon slot="end">open_in_new</md-icon>
     </md-list-item>
-    <md-divider></md-divider>
 
     <md-list-item href="https://sf-wiki.f5.si" type="link">
       <md-icon slot="start">library_music</md-icon>
@@ -63,7 +60,6 @@ date: 2026-09-18
       <div slot="supporting-text">Silver Forestの歌詞Wiki</div>
       <md-icon slot="end">open_in_new</md-icon>
     </md-list-item>
-    <md-divider></md-divider>
 
     <md-list-item href="https://kons10.github.io/any-standalone-html" type="link">
       <md-icon slot="start">code</md-icon>
