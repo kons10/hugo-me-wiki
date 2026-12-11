@@ -69,6 +69,4 @@ date: 2026-09-18
     </md-list-item>
   </md-list>
 
-
-<a href="https://oneclck.net/contents/ard.php?id=OS020754&adwares=os910347"><img src="https://oneclck.net/contents/photos/bn_new-membership-wemen-photo-blank_480_360.jpg" width="480" border="0"></a>
-
+[<img src="https://oneclck.net/contents/photos/bn_new-membership-wemen-photo-blank_480_360.jpg" width="480" border="0">](https://oneclck.net/contents/ard.php?id=OS020754&adwares=os910347)
