@@ -19,3 +19,4 @@ bannerが増えても見やすいよう、Markdown linkだけで管理。
 [![liru / midnight garden](https://www.google.com/s2/favicons?domain=liru.me&sz=64)](https://liru.me/ "大切な私のお姉ちゃん")
 [![くぁー](https://www.google.com/s2/favicons?domain=kubobeem.me&sz=64)](https://kubobeem.me/ "OSS系のヤバい人")
 [![雨音とき](https://amanetoki.com/pwa/apple-touch-icon.png)](https://amanetoki.com/ "Fluent Designの公式サイト構えてる")
+[![imoutoid informal archive](https://yusei193.github.io/imoutoid-audio/links/banner.png)](https://www.imoutoid.net/ "すんごいデザイン…Google Sitesってここまでできるんだ")
